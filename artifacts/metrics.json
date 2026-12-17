@@ -1,0 +1,103 @@
+{
+  "classes": [
+    "ambient_forest",
+    "chainsaw",
+    "gunshot",
+    "noise_other"
+  ],
+  "float32_val_acc": 0.7243682742118835,
+  "float32_test_acc": 0.6497791145784378,
+  "int8_val_acc": 0.7237873947139123,
+  "int8_test_acc": 0.6497791145784378,
+  "trigger_250ms_gunshot_recall": 0.8387096774193549,
+  "trigger_250ms_impulsive_neg_fp_rate": 0.3333333333333333,
+  "model_int8_bytes": 101112,
+  "model_float32_bytes": 359052,
+  "confusion_matrix_int8": [
+    [
+      1157,
+      17,
+      202,
+      394
+    ],
+    [
+      41,
+      432,
+      33,
+      95
+    ],
+    [
+      644,
+      70,
+      3714,
+      981
+    ],
+    [
+      803,
+      95,
+      351,
+      1610
+    ]
+  ],
+  "classification_report_int8": {
+    "ambient_forest": {
+      "precision": 0.4374291115311909,
+      "recall": 0.6536723163841808,
+      "f1-score": 0.5241223103057757,
+      "support": 1770.0
+    },
+    "chainsaw": {
+      "precision": 0.7035830618892508,
+      "recall": 0.718801996672213,
+      "f1-score": 0.7111111111111111,
+      "support": 601.0
+    },
+    "gunshot": {
+      "precision": 0.8637209302325581,
+      "recall": 0.6866333887964503,
+      "f1-score": 0.7650633432897311,
+      "support": 5409.0
+    },
+    "noise_other": {
+      "precision": 0.5227272727272727,
+      "recall": 0.5631339629240993,
+      "f1-score": 0.5421788179828254,
+      "support": 2859.0
+    },
+    "accuracy": 0.6497791145784378,
+    "macro avg": {
+      "precision": 0.6318650940950681,
+      "recall": 0.6555604161942358,
+      "f1-score": 0.6356188956723607,
+      "support": 10639.0
+    },
+    "weighted avg": {
+      "precision": 0.6921183129956601,
+      "recall": 0.6497791145784378,
+      "f1-score": 0.6620350720449342,
+      "support": 10639.0
+    }
+  },
+  "epochs_trained": 70,
+  "onmic_heldout": {
+    "ambient_forest": {
+      "windows": 62,
+      "accuracy": 0.8870967741935484
+    },
+    "chainsaw": {
+      "windows": 52,
+      "accuracy": 0.8846153846153846
+    },
+    "gunshot": {
+      "windows": 48,
+      "accuracy": 0.5
+    },
+    "noise_other": {
+      "windows": 86,
+      "accuracy": 0.8372093023255814
+    },
+    "non_threat_false_alert_rate": 0.033783783783783786,
+    "overall_accuracy": 0.7943548387096774
+  },
+  "backup_of_previous_model": "/Users/ullas/.gemini/antigravity/scratch/esp32-acoustic-guardian/artifacts/backups/20261216_222636"
+}

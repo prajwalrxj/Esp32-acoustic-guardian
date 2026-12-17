@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS Finder metadata
+.DS_Store
+
+# Large raw/curated audio datasets (~555 MB; regenerated via prepare_data.py / expand_dataset.py)
+data/raw/
+data/curated/
+
+# Personal microphone recordings (~24 MB; excluded for privacy & repo size)
+data/recorded/
+
+# Automatic local model rollback backups
+artifacts/backups/
+
+# Temporary / editor files
+*.swp
+*.swo
+.vscode/
+.idea/

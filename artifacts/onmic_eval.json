@@ -1,0 +1,180 @@
+{
+  "model": "/Users/ullas/.gemini/antigravity/scratch/esp32-acoustic-guardian/artifacts/model_int8.tflite",
+  "summary": {
+    "ambient_forest": {
+      "windows": 354,
+      "correct": 348,
+      "false_gun": 0,
+      "false_saw": 4,
+      "accuracy": 0.9830508474576272
+    },
+    "chainsaw": {
+      "windows": 296,
+      "correct": 286,
+      "false_gun": 0,
+      "false_saw": 0,
+      "accuracy": 0.9662162162162162
+    },
+    "gunshot": {
+      "windows": 141,
+      "correct": 120,
+      "false_gun": 0,
+      "false_saw": 4,
+      "accuracy": 0.851063829787234
+    },
+    "noise_other": {
+      "windows": 530,
+      "correct": 506,
+      "false_gun": 5,
+      "false_saw": 12,
+      "accuracy": 0.9547169811320755
+    },
+    "non_threat_false_alert_rate": 0.023755656108597284
+  },
+  "per_file": [
+    {
+      "file": "data/recorded/ambient_forest/esp32_ambient_forest_20261213_174604.wav",
+      "class": "ambient_forest",
+      "windows": 59,
+      "correct": 59,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/ambient_forest/esp32_ambient_forest_birds_phone_20261216_220521.wav",
+      "class": "ambient_forest",
+      "windows": 88,
+      "correct": 84,
+      "false_gun": 0,
+      "false_saw": 4
+    },
+    {
+      "file": "data/recorded/ambient_forest/esp32_ambient_forest_fan_ac_20261216_220241.wav",
+      "class": "ambient_forest",
+      "windows": 88,
+      "correct": 88,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/ambient_forest/esp32_ambient_forest_quiet_room_20261216_220108.wav",
+      "class": "ambient_forest",
+      "windows": 119,
+      "correct": 117,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/chainsaw/esp32_chainsaw_20261213_174734.wav",
+      "class": "chainsaw",
+      "windows": 51,
+      "correct": 51,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/chainsaw/esp32_chainsaw_phone_1m_20261216_221438.wav",
+      "class": "chainsaw",
+      "windows": 72,
+      "correct": 68,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/chainsaw/esp32_chainsaw_phone_3m_20261216_221538.wav",
+      "class": "chainsaw",
+      "windows": 88,
+      "correct": 83,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/chainsaw/esp32_chainsaw_variety_20261216_222028.wav",
+      "class": "chainsaw",
+      "windows": 85,
+      "correct": 84,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/gunshot/esp32_gunshot_20261213_175023.wav",
+      "class": "gunshot",
+      "windows": 36,
+      "correct": 33,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/gunshot/esp32_gunshot_phone_1m_20261216_222136.wav",
+      "class": "gunshot",
+      "windows": 49,
+      "correct": 38,
+      "false_gun": 0,
+      "false_saw": 2
+    },
+    {
+      "file": "data/recorded/gunshot/esp32_gunshot_phone_3m_20261216_222239.wav",
+      "class": "gunshot",
+      "windows": 4,
+      "correct": 3,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/gunshot/esp32_gunshot_variety_20261216_222409.wav",
+      "class": "gunshot",
+      "windows": 52,
+      "correct": 46,
+      "false_gun": 0,
+      "false_saw": 2
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_20261213_175130.wav",
+      "class": "noise_other",
+      "windows": 59,
+      "correct": 57,
+      "false_gun": 2,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_claps_taps_20261216_221120.wav",
+      "class": "noise_other",
+      "windows": 88,
+      "correct": 81,
+      "false_gun": 1,
+      "false_saw": 4
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_doors_drops_20261216_221215.wav",
+      "class": "noise_other",
+      "windows": 88,
+      "correct": 85,
+      "false_gun": 0,
+      "false_saw": 2
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_media_phone_20261216_221313.wav",
+      "class": "noise_other",
+      "windows": 88,
+      "correct": 83,
+      "false_gun": 1,
+      "false_saw": 4
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_speech_loud_20261216_221026.wav",
+      "class": "noise_other",
+      "windows": 88,
+      "correct": 88,
+      "false_gun": 0,
+      "false_saw": 0
+    },
+    {
+      "file": "data/recorded/noise_other/esp32_noise_other_speech_normal_20261216_220845.wav",
+      "class": "noise_other",
+      "windows": 119,
+      "correct": 112,
+      "false_gun": 1,
+      "false_saw": 2
+    }
+  ]
+}
